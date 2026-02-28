@@ -1,0 +1,20 @@
+{
+    "name": "sys4soft/bng",
+    "description": "Aplicação para gestão de name gathering.",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Thiago Silva",
+            "email": "59424663+ithiagosilva@users.noreply.github.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "bng\\Controllers\\":["app/controllers"]
+        },
+        "files": [
+            "app/config.php"
+        ]
+    }
+}
